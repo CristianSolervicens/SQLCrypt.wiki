@@ -7,6 +7,7 @@ It's simple but Powerful for developers, it has some interesting features
 * Navegate your Databases and objects and get their definition in the left pannel (Ctrl+j). You can look for the objects by name, you can find all tables containing a specific column name, stored procedures, functions, triggers by their internal (text) content. 
 * Execute all the current script or just a selected part by pressing Ctrl+E
 * You can edit comments (Ctrl+P) for all your database objects (and columns in the case of tables and views) in a simple and direct way through SQL Server "Extended Properties". Don't forget to use alter <object> instead DROP & CREATE or your comments will be lost.
+* Review your Tables indexes and create indexes through an assistant.
 * Good editing cappabillities through Scintilla.Net (thanks to [jacobslusser](https://github.com/jacobslusser/ScintillaNET) for his great job!)
 >* Multiline editting
 >* Replace Tabs with Spaces
