@@ -42,12 +42,17 @@ Enter the text to search for in "Buscar" field (below the Objects list).
 ![2024-07-26_23h29_30](https://github.com/user-attachments/assets/f0231327-ff87-463e-9f11-0f4906770516)
 
 ## **Easily execute your common Scripts from a lis** pressing [Ctrl] + [i]
+It's simple SQL saved on the "CommonTasks" folder with .sqc extension, inside them you can put placeholders
+for parameters like this #ParamName#, if the parameter is a string you must put it between cuotes '#ParamName#'
 ![2024-07-26_23h37_32](https://github.com/user-attachments/assets/2b0e8ec7-cd2f-4fac-aef3-7b57357e9582)
 
-## Code **Snippets** [Ctrl] + [.] and placeholders (denoted like thi <PlaceHolderName>) completion...
-pressing [Ctrl] + [-] and your snippet will be pasted in the editor with the right indentation.
+## Code **Snippets** [Ctrl] + [.]
+And your snippet will be pasted in the editor with the right indentation.
+Snippets support placeholders completion (denoted like this \<PlaceHolderName\>) pressing [Ctrl] + [-] you can jump to the next
+placeholder.
 ![2024-08-10_16h30_51](https://github.com/user-attachments/assets/ee8e9f20-2ece-4b68-90da-4c0375203b6a)
 
-## **Insert Column Names** Show the object Pannel [Ctrl] + [j], select your target Table Name, select the columns
-and press [Enter] your column names will be pasted into the editor with the rigt indentation.
+## **Insert Column Names** Show the object Pannel [Ctrl] + [j]
+Select your target Table Name, select the columns and press [Enter]. Your column names will be pasted into the editor
+with the rigt indentation.
 ![2024-08-10_16h35_37](https://github.com/user-attachments/assets/bdcaf3d1-39b0-41b1-86e0-1d8002384b47)
