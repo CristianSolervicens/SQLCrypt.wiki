@@ -33,12 +33,14 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
 ## **Edit Extended Propperties** with [Ctrl] + [p]
 ![2024-07-26_23h26_33](https://github.com/user-attachments/assets/8b440a5e-17d5-4e10-94ff-a338f335b4eb)
 
-## **Find Tables and Views By Column Names** Enter the name in "Buscar" field (below the Objects list)
-Press [Ctrl] + [J] to show the Objects Pannel.
+## **Find Tables and Views By Column Names**
+Press [Ctrl] + [J] to show the Objects Pannel. Enter the name in "Buscar" field (below the Objects list),
+press mouse right click over the Object list and select the action you want. 
 ![2024-07-26_23h27_42](https://github.com/user-attachments/assets/b8938d3d-05d4-43b4-bb24-68ed16a7445a)
 
 ## **Find Stored Procedures, Triggers, Functions by Text inside and Review/Edit their content**
-Enter the text to search for in "Buscar" field (below the Objects list).
+Press [Ctrl] + [J] to show the Objects Pannel. Enter the text to search for in "Buscar" field (below the Objects list).
+Mouse right click over the Object list and select the action you want.
 ![2024-07-26_23h29_30](https://github.com/user-attachments/assets/f0231327-ff87-463e-9f11-0f4906770516)
 
 ## **Easily execute your common Scripts from a lis** pressing [Ctrl] + [i]
