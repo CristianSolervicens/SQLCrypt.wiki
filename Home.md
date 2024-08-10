@@ -30,6 +30,9 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
 ## **Connect To your Database Server**  [Alt] + [c]
 ![2024-07-26_23h24_21](https://github.com/user-attachments/assets/b72c2509-2c79-4ed0-8d25-77f695b4574e)
 
+## **Object Pannel** [Ctrl] + [J]
+![2024-08-10_17h13_10](https://github.com/user-attachments/assets/be691cec-22bb-43f1-a3e3-05c1b8dfa62d)
+
 ## **Edit Extended Propperties** with [Ctrl] + [p]
 ![2024-07-26_23h26_33](https://github.com/user-attachments/assets/8b440a5e-17d5-4e10-94ff-a338f335b4eb)
 
