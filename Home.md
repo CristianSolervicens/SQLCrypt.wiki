@@ -27,23 +27,25 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
 
 **NOTE:** Yoy can also download my project "DatabaseDictionary.NET" to create a Document (one per Database) in html format, there you can see all the comments (Extended Properties) you'd saved in your Databases, with a customizable logo.
 
-## **Connect To your Database Server**
+## **Connect To your Database Server**  [Alt] + [c]
 ![2024-07-26_23h24_21](https://github.com/user-attachments/assets/b72c2509-2c79-4ed0-8d25-77f695b4574e)
 
-## **Edit Extended Propperties**
+## **Edit Extended Propperties** with [Ctrl] + [p]
 ![2024-07-26_23h26_33](https://github.com/user-attachments/assets/8b440a5e-17d5-4e10-94ff-a338f335b4eb)
 
-## **Find Tables and Views By Column Names**
+## **Find Tables and Views By Column Names** Enter the name in "Buscar" field (below the Objects list)
+Press [Ctrl] + [J] to show the Objects Pannel.
 ![2024-07-26_23h27_42](https://github.com/user-attachments/assets/b8938d3d-05d4-43b4-bb24-68ed16a7445a)
 
 ## **Find Stored Procedures, Triggers, Functions by Text inside and Review/Edit their content**
+Enter the text to search for in "Buscar" field (below the Objects list).
 ![2024-07-26_23h29_30](https://github.com/user-attachments/assets/f0231327-ff87-463e-9f11-0f4906770516)
 
-## **Easily execute your common Scripts from a lis**
+## **Easily execute your common Scripts from a lis** pressing [Ctrl] + [i]
 ![2024-07-26_23h37_32](https://github.com/user-attachments/assets/2b0e8ec7-cd2f-4fac-aef3-7b57357e9582)
 
-## Code **Snippets** [Ctrl] + [.] and placeholders completion... pressing [Ctrl] + [-] and your snippet will
-be pasted in the editor with the right indentation.
+## Code **Snippets** [Ctrl] + [.] and placeholders (denoted like thi <PlaceHolderName>) completion...
+pressing [Ctrl] + [-] and your snippet will be pasted in the editor with the right indentation.
 ![2024-08-10_16h30_51](https://github.com/user-attachments/assets/ee8e9f20-2ece-4b68-90da-4c0375203b6a)
 
 ## **Insert Column Names** Show the object Pannel [Ctrl] + [j], select your target Table Name, select the columns
