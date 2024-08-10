@@ -11,17 +11,17 @@ It's simple but Powerful for developers, it has some interesting features
 * **ResultSets:** Support multiple Result-Sets to grid, in the view Window you can navigate through the result-sets with [Ctrl]+[N] > **Next ResultSet** [Ctrl]+[P] > **Previous ResultSet** and save them to **Excel** (thanks to [EPPLUS](https://www.epplussoftware.com/)) or **Json format** (The famous [Newtonsoft](https://www.newtonsoft.com/json)).
 * **Code Snippets:** You can create your Code Snippets or extend my list storing Them in the "Snippets" folder with placeholders like <your comment>, and just press [F2] to select them and drag & drop tables and column names (you can select many) from the left pannel.
 * Good editing cappabillities through Scintilla.Net (thanks to [jacobslusser](https://github.com/jacobslusser/ScintillaNET) for his great job!)
->* Multiline editting
->* Replace Tabs with Spaces
->* Find & Replace
->* Braces and quotes autocompletion
->* Braces and quotes autocompletion arround a selection
->* Drag & Drop Table Names and Column Names
->* Show White Spaces
->* Trim Trailing Spaces
->* Autocomplete Keywords (extendable)
->* Sintax Highlight for SQL
->* Brace Matching (with colloring)
+ - Multiline editting
+ - Replace Tabs with Spaces
+ - Find & Replace
+ - Braces and quotes autocompletion
+ - Braces and quotes autocompletion arround a selection
+ - Drag & Drop Table Names and Column Names
+ - Show White Spaces
+ - Trim Trailing Spaces
+ - Autocomplete Keywords (extendable)
+ - Sintax Highlight for SQL
+ - Brace Matching (with colloring)
 
 
 **NOTE:** Yoy can also download my project "DatabaseDictionary.NET" to create a Document (one per Database) in html format, there you can see all the comments (Extended Properties) you'd saved in your Databases, with a customizable logo.
