@@ -42,5 +42,10 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
 ## **Easily execute your common Scripts from a lis**
 ![2024-07-26_23h37_32](https://github.com/user-attachments/assets/2b0e8ec7-cd2f-4fac-aef3-7b57357e9582)
 
-## Code **Snippets** and placeholders completion...
+## Code **Snippets** [Ctrl] + [.] and placeholders completion... pressing [Ctrl] + [-] and your snippet will
+be pasted in the editor with the right indentation.
 ![2024-08-10_16h30_51](https://github.com/user-attachments/assets/ee8e9f20-2ece-4b68-90da-4c0375203b6a)
+
+## **Insert Column Names** Show the object Pannel [Ctrl] + [j], select your target Table Name, select the columns
+and press [Enter] your column names will be pasted into the editor with the rigt indentation.
+![2024-08-10_16h35_37](https://github.com/user-attachments/assets/bdcaf3d1-39b0-41b1-86e0-1d8002384b47)
