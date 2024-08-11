@@ -28,6 +28,8 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
 **NOTE:** Yoy can also download my project "DatabaseDictionary.NET" to create a Document (one per Database) in html format, there you can see all the comments (Extended Properties) you'd saved in your Databases, with a customizable logo.
 
 ## **Connect To your Database Server**  [Alt] + [c]
+Click the "Green Plus Button" to create a new Connection, Database is not needed. You can test the connection with the "Plug Button" (fourth from left)
+Save it with the (Diskette :) ) (third button), Connect with the check Button (first one), Delete existing Connection with the trash Button, or just leave (cancel) with the last Button.
 ![2024-07-26_23h24_21](https://github.com/user-attachments/assets/b72c2509-2c79-4ed0-8d25-77f695b4574e)
 
 ## **Select Existing Connection**
@@ -40,6 +42,11 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
 ![2024-08-10_17h13_10](https://github.com/user-attachments/assets/be691cec-22bb-43f1-a3e3-05c1b8dfa62d)
 
 ## **Edit Extended Propperties** with [Ctrl] + [p]
+Expand the tree, Expand the object type you want, doubble click on the object name, fill in the comments for the object (top) and the columns,
+in the "Comment" column, when your'e done with the object click on "Grabar". In the Top right side of the window you can see a combo "MS_Description",
+this is the default, but you can also set your own Labels for different purposes, by example if you want to identify the tables with sensitive data
+you can use a custom label "SensitiveData" or "Security", then with my [DatabaseDictionary](https://github.com/CristianSolervicens/DataBaseDictionary.Net) application you can choose the same Label Name and select "Sólo con Comentarios"
+checkbox and only those objects with the label will be documented (the output is a html file).
 ![2024-07-26_23h26_33](https://github.com/user-attachments/assets/8b440a5e-17d5-4e10-94ff-a338f335b4eb)
 
 ## **Find Tables and Views By Column Names**
