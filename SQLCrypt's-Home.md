@@ -12,16 +12,16 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
 - **ResultSets:** Support multiple Result-Sets to grid, in the view Window you can navigate through the result-sets with [Ctrl]+[N] > **Next ResultSet** [Ctrl]+[P] > **Previous ResultSet** and save them to **Excel** (thanks to [EPPLUS](https://www.epplussoftware.com/)) or **Json format** (The famous [Newtonsoft](https://www.newtonsoft.com/json)).
 - **Code Snippets:** You can create your Code Snippets or extend my list storing Them in the "Snippets" folder with placeholders like <your comment>, and just press [F2] to select them and drag & drop tables and column names (you can select many) from the left pannel.
 - Good editing cappabillities through Scintilla.Net (thanks to [jacobslusser](https://github.com/jacobslusser/ScintillaNET) for his great job!)
-  - Multiline editting
-  - Replace Tabs with Spaces
-  - Find & Replace
-  - Braces and quotes autocompletion
-  - Braces and quotes autocompletion arround a selection
+  - Multiline editting ([Shift] + [Alt] + Arrow Keys  Or [Ctrl] + Mouse Click where you need to put a Cursor)
+  - Replace Tabs with Spaces (menu)
+  - Find & Replace (menu or F3)
+  - Braces and quotes autocompletion (automatic)
+  - Braces and quotes autocompletion arround a selection (automatic)
   - Drag & Drop Table Names and Column Names
-  - Show White Spaces
-  - Trim Trailing Spaces
-  - Autocomplete Keywords (extendable)
-  - Sintax Highlight for SQL
+  - Show White Spaces (nemu)
+  - Trim Trailing Spaces (menu)
+  - Autocomplete Keywords (extendable, automatic)
+  - Sintax Highlight for SQL (automatic)
   - Brace Matching (with colloring)
 
 
