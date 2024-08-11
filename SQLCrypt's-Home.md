@@ -45,7 +45,7 @@ Save it with the (Diskette :) ) (third button), Connect with the check Button (f
 Expand the tree, Expand the object type you want, doubble click on the object name, fill in the comments for the object (top) and the columns,
 in the "Comment" column, when your'e done with the object click on "Grabar". In the Top right side of the window you can see a combo "MS_Description",
 this is the default, but you can also set your own Labels for different purposes, by example if you want to identify the tables with sensitive data
-you can use a custom label "SensitiveData" or "Security", then with my [DatabaseDictionary](https://github.com/CristianSolervicens/DataBaseDictionary.Net) application you can choose the same Label Name and select "Sólo con Comentarios"
+you can use a custom label "SensitiveData" or "Security", then with my [DatabaseDictionary](https://github.com/CristianSolervicens/DataBaseDictionary.Net/wiki/Wellcome-to-DataBaseDictionary-Wiki-!!!) application you can choose the same Label Name and select "Sólo con Comentarios"
 checkbox and only those objects with the label will be documented (the output is a html file).
 ![2024-07-26_23h26_33](https://github.com/user-attachments/assets/8b440a5e-17d5-4e10-94ff-a338f335b4eb)
 
