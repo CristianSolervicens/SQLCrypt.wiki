@@ -23,6 +23,10 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
   - Autocomplete Keywords (extendable, automatic)
   - Sintax Highlight for SQL (automatic)
   - Brace Matching (with colloring)
+  - Syntax Check (Selection or all File) [Ctrl] + [Shift] + [C]
+  - Reformat SQL (Selection or all File) [Ctrl] + [Shift] + [F]
+  - Trim Blanks in line [Ctrl] + [SpaceBar]
+  - Split lines by Comma [Ctrl] + [,]
 
 
 **NOTE:** Yoy can also download my project "DatabaseDictionary.NET" to create a Document (one per Database) in html format, there you can see all the comments (Extended Properties) you'd saved in your Databases, with a customizable logo.
