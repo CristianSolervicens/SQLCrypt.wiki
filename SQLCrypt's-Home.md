@@ -4,14 +4,23 @@
 It's simple but Powerful for developers, it has some interesting features
 
 - **Store your most used scripts** and execute them easily. Store them in the "CommonTasks" folder with **.sqc** extension, then you can execute them even with arguments (#argument#) just pressing [Ctrl]+[i].
+
 - **Navegate your Databases and objects** and get their definition in the left pannel (Ctrl+j). You can look for the objects by name, you can find all tables containing a specific column name, stored procedures, functions, triggers by their internal (text) content (Check the popup menu with Right-Click).
+
 - **Execute** the current script or just a selection pressing [Ctrl]+[E]
+
 - You can **Edit Database Objects Comments (and columns)** through SQL Server "Extended Properties" in a simple and direct way. Don't forget to use alter <object> instead DROP & CREATE or your comments will be lost.
+
 - **Review your Tables Indexes** and Create or drop indexes through a simple assistant.
+
 - **ResultSets:** Support multiple Result-Sets to grid, in the view Window you can navigate through the result-sets with [Ctrl]+[N] > **Next ResultSet** [Ctrl]+[P] > **Previous ResultSet** and save them to **Excel** (thanks to [EPPLUS](https://www.epplussoftware.com/)) or **Json format** (thanks to the famous [Newtonsoft](https://www.newtonsoft.com/json)).
+
 - **Code Snippets:** (Shortcut: [Ctrl] + [.]) You can create your own Code Snippets (or just use mine) storing Them in the "Snippets" folder with placeholders like \<your_comment\> (names without spaces), and to complete them, press [F2] or [Ctrl] + [-] to select, then and drag & drop tables and column names (you can select many) from the left pannel to replace the placeholder.
+
 - **Syntax Check** It applies on Selection or all Text - Shortcut: [Ctrl] + [Shift] + [C]
+
 - **Reformat SQL** It applies on Selection or all Text - Shortcut: [Ctrl] + [Shift] + [F]
+
 - Good editing cappabillities through Scintilla.Net (thanks to [jacobslusser](https://github.com/jacobslusser/ScintillaNET) for his great job!)
   - Multiline editting ([Shift] + [Alt] + Arrow Keys  Or [Ctrl] + Mouse Click where you need to put a Cursor)
   - Replace Tabs with Spaces (menu)
