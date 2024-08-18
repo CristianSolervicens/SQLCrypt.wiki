@@ -5,7 +5,7 @@ It's simple but Powerful for developers, it has some interesting features
 
 - **Store your most used scripts** and execute them easily. Store them in the "CommonTasks" folder with **.sqc** extension, then you can execute them even with arguments (#argument#) just pressing [Ctrl]+[i].
 
-- **Navegate your Databases and objects** and get their definition in the left pannel (Ctrl+j). You can look for the objects by name, you can find all tables containing a specific column name, stored procedures, functions, triggers by their internal (text) content (Check the popup menu with Right-Click).
+- **Navegate your Databases and objects** and get their definition in the left pannel ( Shortcut: [Ctrl] + [j] ). You can look for the objects by name, find all tables containing a specific column name, stored procedures, functions, triggers by their internal (text) content (Check the popup menu with Right-Click).
 
 - **Execute** the current script or just a selection pressing [Ctrl]+[E]
 
