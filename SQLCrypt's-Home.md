@@ -18,13 +18,13 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
   - Braces and quotes autocompletion (automatic)
   - Braces and quotes autocompletion arround a selection (automatic)
   - Drag & Drop Table Names and Column Names
-  - Show White Spaces (nemu)
+  - Show White Spaces (menu)
   - Trim Trailing Spaces (menu)
   - Autocomplete Keywords (extendable, automatic)
   - Sintax Highlight for SQL (automatic)
   - Brace Matching (with colloring)
-  - Syntax Check (Selection or all File) [Ctrl] + [Shift] + [C]
-  - Reformat SQL (Selection or all File) [Ctrl] + [Shift] + [F]
+  - Syntax Check (Selection or all Text) [Ctrl] + [Shift] + [C]
+  - Reformat SQL (Selection or all Text) [Ctrl] + [Shift] + [F]
   - Trim Blanks in line [Ctrl] + [SpaceBar]
   - Split lines by Comma [Ctrl] + [,]
 
