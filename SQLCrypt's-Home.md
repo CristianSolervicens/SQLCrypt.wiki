@@ -11,6 +11,8 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
 - Review your Tables Indexes and create or drop indexes through an assistant.
 - **ResultSets:** Support multiple Result-Sets to grid, in the view Window you can navigate through the result-sets with [Ctrl]+[N] > **Next ResultSet** [Ctrl]+[P] > **Previous ResultSet** and save them to **Excel** (thanks to [EPPLUS](https://www.epplussoftware.com/)) or **Json format** (The famous [Newtonsoft](https://www.newtonsoft.com/json)).
 - **Code Snippets:** You can create your Code Snippets or extend my list storing Them in the "Snippets" folder with placeholders like <your comment>, and just press [F2] to select them and drag & drop tables and column names (you can select many) from the left pannel.
+- Syntax Check (Selection or all Text) [Ctrl] + [Shift] + [C]
+- Reformat SQL (Selection or all Text) [Ctrl] + [Shift] + [F]
 - Good editing cappabillities through Scintilla.Net (thanks to [jacobslusser](https://github.com/jacobslusser/ScintillaNET) for his great job!)
   - Multiline editting ([Shift] + [Alt] + Arrow Keys  Or [Ctrl] + Mouse Click where you need to put a Cursor)
   - Replace Tabs with Spaces (menu)
@@ -23,8 +25,6 @@ Server "Extended Properties". Don't forget to use alter <object> instead DROP & 
   - Autocomplete Keywords (extendable, automatic)
   - Sintax Highlight for SQL (automatic)
   - Brace Matching (with colloring)
-  - Syntax Check (Selection or all Text) [Ctrl] + [Shift] + [C]
-  - Reformat SQL (Selection or all Text) [Ctrl] + [Shift] + [F]
   - Trim Blanks in line [Ctrl] + [SpaceBar]
   - Split lines by Comma [Ctrl] + [,]
 
