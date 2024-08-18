@@ -42,7 +42,7 @@ It's simple but Powerful for developers, it has some interesting features
 ## **Connect To your Database Server**  [Alt] + [c]
 Click the "Green Plus Button" to create a new Connection, Database is not needed. You can test the connection with the "Plug Button" (fourth from left)
 Save it with the (Diskette :) ) (third button), Connect with the check Button (first one), Delete existing Connection with the trash Button, or just leave (cancel) with the last Button.
-![2024-07-26_23h24_21](https://github.com/user-attachments/assets/b72c2509-2c79-4ed0-8d25-77f695b4574e)
+
 
 ## **Select Existing Connection**
 ![2024-08-10_17h32_07](https://github.com/user-attachments/assets/a6b17536-f2fa-4f17-a5aa-efe92b922061)
