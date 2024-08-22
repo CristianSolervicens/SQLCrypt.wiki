@@ -17,6 +17,8 @@ It's simple but Powerful for developers, it has some interesting features
 
 - **Code Snippets:** (Shortcut: [Ctrl] + [.]) You can create your own Code Snippets (or just use mine) storing Them in the "Snippets" folder with placeholders like \<your_comment\> (names without spaces), and to complete them, press [F2] or [Ctrl] + [-] to select, then and drag & drop tables and column names (you can select many) from the left pannel to replace the placeholder.
 
+- **Multiple Encoding Support** (Thanks to Ude.NetStandard !!) The oppened files will be saved with the same enconding. For new files utf-8 will be used.
+
 - **Syntax Check** It applies on Selection or all Text - Shortcut: [Ctrl] + [Shift] + [C]
 
 - **Reformat SQL** It applies on Selection or all Text - Shortcut: [Ctrl] + [Shift] + [F]
