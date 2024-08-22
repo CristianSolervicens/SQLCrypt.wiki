@@ -35,6 +35,7 @@ It's simple but Powerful for developers, it has some interesting features
   - Brace Matching (with colloring)
   - Trim Blanks in line [Ctrl] + [SpaceBar]
   - Split lines by Comma [Ctrl] + [,]
+  - Recent Files List (limited to 15 files FIFO)
 
 
 **NOTE:** Yoy can also download my project "DatabaseDictionary.NET" to create a Document (one per Database) in html format, there you can see all the comments (Extended Properties) you'd saved in your Databases, with a customizable logo.
