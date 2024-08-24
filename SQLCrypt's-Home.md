@@ -9,6 +9,10 @@ It's simple but Powerful for developers, it has some interesting features
 
 - **Execute** the current script or just a selection pressing [Ctrl]+[E]
 
+- **Recent Files** The app remembers the last 15 opened files to find easily the scripts you're working with.
+
+- The app remembers the last folder you're working in, and the last position and size of the main window.
+
 - You can **Edit Database Objects Comments (and columns)** through SQL Server "Extended Properties" in a simple and direct way. Don't forget to use alter <object> instead DROP & CREATE or your comments will be lost.
 
 - **Review your Tables Indexes** and Create or drop indexes through a simple assistant.
