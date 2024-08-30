@@ -27,7 +27,7 @@ It's simple but Powerful for developers, it has some interesting features
 
 - **Reformat SQL** It applies on Selection or all Text - Shortcut: [Ctrl] + [Shift] + [F]
 
-- Good editing cappabillities through Scintilla.Net (thanks to [jacobslusser](https://github.com/jacobslusser/ScintillaNET) for his great job!)
+- Good editing cappabillities through Scintilla.Net (thanks to [desjarlais](https://github.com/desjarlais/Scintilla.NET) for his great job!)
   - Multiline editting ([Shift] + [Alt] + Arrow Keys  Or [Ctrl] + Mouse Click where you need to put a Cursor)
   - Replace Tabs with Spaces (menu)
   - Find & Replace (menu or F3)
@@ -42,6 +42,10 @@ It's simple but Powerful for developers, it has some interesting features
   - Trim Blanks in line [Ctrl] + [SpaceBar]
   - Split lines by Comma [Ctrl] + [,]
   - Recent Files List (limited to 15 files FIFO)   (**NEW)
+  - Selected to Uppercase [Ctrl] + [Shift] + [U]
+  - Selected to Lowercase [Ctrl] + [U]
+  - Delete Line [Ctrl] + [L]
+  - Close File or Clean Editor [Ctrl] + [K]
 
 
 **NOTE:** Yoy can also download my project "DatabaseDictionary.NET" to create a Document (one per Database) in html format, there you can see all the comments (Extended Properties) you'd saved in your Databases, with a customizable logo.
